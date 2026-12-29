@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <title>Daily Planner</title>
+</head>
+<body>
+  <h1>My Day</h1>
+  <ul id="tasks"></ul>
+  <h2>How was the day?</h2>
+<select id="mood">
+  <option value="">Choose</option>
+  <option>Bad</option>
+  <option>Low</option>
+  <option>Okay</option>
+  <option>Good</option>
+  <option>Great</option>
+</select>
+  <h2>Diary</h2>
+<textarea id="note" rows="6" placeholder="How was your day?"></textarea>
+<h2>My progress</h2>
+<div id="progress"></div>
+<button id="backup">Download backup</button>
+<p>Restore a backup: <input type="file" id="restore" accept=".json,.txt"></p>
+<h2>Old days</h2>
+<input type="date" id="old">
+<p id="result" style="white-space: pre-line"></p>
+<h2>All entries</h2>
+<button onclick="showEntries(7)">Week</button>
+<button onclick="showEntries(30)">Month</button>
+<button onclick="showEntries(365)">Year</button>
+<div id="entries" style="white-space: pre-line"></div>
+  <script src="script.js"></script>
+</body>
+</html>

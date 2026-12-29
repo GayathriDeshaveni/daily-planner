@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 16px;
+  background: #f4f7fb;
+  color: #1d2a4d;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li, select, textarea {
+  background: white;
+  border: 1px solid #cfd9ea;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
